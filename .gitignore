@@ -1,0 +1,10 @@
+.idea
+**/librealsense
+.DS_Store
+*.o
+*.elf
+*.out
+*.map
+*.list
+sensors/followLine
+Debug/
